@@ -7,7 +7,7 @@
 [Figma](https://www.figma.com/design/9GFN1bzp2LFcHMfjXq8jKt/FATEC?node-id=58-2&p=f&t=2jKbkRnFQxeQVYNv-0)  
 
 ## 💬 Padrão de commit  
-[Padrao de Commit e Branch.pdf](https://drive.google.com/file/d/1Ak6U6cThfyv7Ke0JblTTL93wmka2xkw5/view?usp=sharing) 
+[Padrao de Commit e Branch.pdf](https://drive.google.com/file/d/1VXGK8lx8ESMiPfJXZ-Bhh7oMYXh0UKEU/view) 
 
 ## :bar_chart: UML  
 [BrModelo ](https://app.brmodeloweb.com/#!/publicview/67d8d1dafcab2c9e7655d4dd) 
