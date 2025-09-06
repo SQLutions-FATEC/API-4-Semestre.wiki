@@ -9,14 +9,14 @@
 ## 💬 Padrão de commit  
 [Padrao de Commit e Branch.pdf](https://drive.google.com/file/d/1VXGK8lx8ESMiPfJXZ-Bhh7oMYXh0UKEU/view) 
 
-## :bar_chart: UML  
+## :bar_chart: UML (To Do)
 [BrModelo ](https://app.brmodeloweb.com/#!/publicview/67d8d1dafcab2c9e7655d4dd) 
 
 ## :people_hugging: Slack (Somente para PO)  
 Comunicação interna disponível via Slack.  
 
 ## 📄 Kanban  
-Gestão das tarefas e progresso do projeto via Kanban.  
+Gestão das tarefas e progresso do projeto via Kanban utilizando Jira.  
 
 ## 🆚 IDE (To do / Visual Studio Code)
 [IntelliJ](https://www.jetbrains.com/pt-br/idea/)
