@@ -6,8 +6,8 @@
 ## :thread: Wireframe (To Do)
 [Figma](https://www.figma.com/design/9GFN1bzp2LFcHMfjXq8jKt/FATEC?node-id=58-2&p=f&t=2jKbkRnFQxeQVYNv-0)  
 
-## 💬 Padrão de commit  
-[Padrao de Commit e Branch.pdf](https://drive.google.com/file/d/1tK2H10NovxBHO3kRFmKtOUjYZ3ZZ9O75/view) 
+## 💬 Padrão de commit e Estratégia de branch
+[Padrao de Commit e Estratégia de Branch.pdf](https://drive.google.com/file/d/1tK2H10NovxBHO3kRFmKtOUjYZ3ZZ9O75/view) 
 
 ## :bar_chart: UML (To Do)
 [BrModelo ](https://app.brmodeloweb.com/#!/publicview/67d8d1dafcab2c9e7655d4dd) 
