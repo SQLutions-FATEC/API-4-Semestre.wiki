@@ -37,11 +37,15 @@ Construir um sistema de monitoramento contínuo e comunicação interativa:
 
 ---
 
-## 🔹 Requisitos Funcionais(?)  
-- Desenvolver uma **interface de cadastro** de empresas e profissionais (incluindo foto).  
-- Desenvolver **filtragem** por data, empresa e profissional.  
-- Permitir a **extração de relatórios**.  
-- Criar um **dashboard** com gráficos e opções de filtragem.  
-- API para **consumo dos dados** _(Desejável)_.  
+## 🔹 Requisitos Funcionais 
+- Permitir o upload de arquivos `.csv` contendo dados de radares, validando, limpando e armazenando as informações no banco de dados. 
+- Exibir indicadores de mobilidade urbana (velocidade média, volume, variação) em gráficos e dashboards interativos.
+- Possibilitar filtragem dos dados por bairros/regiões da cidade para análise segmentada. 
+- Apresentar mapas de calor representando a intensidade de tráfego por região. 
+- Calcular e exibir níveis de gravidade (ex.: tráfego nível 1 a 5) por região. 
+- Disparar alertas automáticos quando os indicadores atingirem níveis críticos. 
+- Atualizar dashboards e mapas de forma periódica/automática sem recarregamento manual. 
+- Garantir diferenciação entre gestor e cidadão: gestores acessam dados sensíveis; cidadãos acessam informações públicas.
+- Gerar relatórios em PDF/Excel com os indicadores e gráficos para compartilhamento.
 
 
