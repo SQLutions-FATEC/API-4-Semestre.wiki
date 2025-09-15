@@ -3,8 +3,8 @@
 ## 🎯 Backlog de Produto e User Story  
  [Backlog e User Story](https://github.com/SQLutions-FATEC/API-4-Semestre?tab=readme-ov-file#-backlogs--user-stories)  
 
-## :thread: Wireframe (To Do)
-[Figma](https://www.figma.com/design/9GFN1bzp2LFcHMfjXq8jKt/FATEC?node-id=58-2&p=f&t=2jKbkRnFQxeQVYNv-0)  
+## :thread: Wireframe
+[Figma](https://www.figma.com/design/2OHuwJEk8iXPdaErQLq9aQ/API-4%C2%BA-Semestre?node-id=0-1&t=HdVYxXAYObJwSTIE-1)  
 
 ## 💬 Padrão de commit e Estratégia de branch
 [Padrao de Commit e Estratégia de Branch.pdf](https://drive.google.com/file/d/1tK2H10NovxBHO3kRFmKtOUjYZ3ZZ9O75/view) 
