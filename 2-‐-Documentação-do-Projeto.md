@@ -18,5 +18,5 @@ Comunicação interna disponível via Slack.
 ## 📄 Kanban  
 Gestão das tarefas e progresso do projeto via Kanban utilizando Jira.  
 
-## 🆚 IDE (To do / Visual Studio Code)
-[IntelliJ](https://www.jetbrains.com/pt-br/idea/)
+## 🆚 IDE 
+[Visual Studio Code](https://code.visualstudio.com/)
