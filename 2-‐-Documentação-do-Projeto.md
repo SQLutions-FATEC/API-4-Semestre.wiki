@@ -9,8 +9,8 @@
 ## 💬 Padrão de commit e Estratégia de branch
 [Padrao de Commit e Estratégia de Branch.pdf](https://drive.google.com/file/d/1tK2H10NovxBHO3kRFmKtOUjYZ3ZZ9O75/view) 
 
-## :bar_chart: UML (To Do)
-[BrModelo ](https://app.brmodeloweb.com/#!/publicview/67d8d1dafcab2c9e7655d4dd) 
+## :bar_chart: UML 
+[BrModelo ](https://dbdiagram.io/d/68d0908c960f6d821a1e0669) 
 
 ## :people_hugging: Slack (Somente para PO)  
 Comunicação interna disponível via Slack.  
