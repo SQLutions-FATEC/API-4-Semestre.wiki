@@ -394,7 +394,7 @@ docker compose up -d
 
 ## 📊 Modo de Importação de Dados
 
-O serviço PostgreSQL suporta dois modos de operação controlados pela variável de ambiente `POSTGRES_IMPORT_MODE`.
+O serviço PostgreSQL suporta dois modos de operação controlados pela variável de ambiente `POSTGRES_IMPORT_MODE`. Essas configurações podem ser modificadas pelo arquivo `deploy/postgres/entrypoint.sh`.
 
 ### Modo Importação (`POSTGRES_IMPORT_MODE=true`)
 
@@ -434,7 +434,7 @@ O serviço PostgreSQL suporta dois modos de operação controlados pela variáve
 ### Problemas Comuns e Soluções
 
 #### Problema: "Porta já em uso"
-
+Caso apenas o contêiner do PostgreSQL não esteja funcionando, esse é provavelmente o motivo.
 **Erro:**
 ```
 Error: bind: address already in use
